@@ -1,0 +1,10 @@
+title: Jerry Abrams
+description: Notes on governance, risk, compliance, third party risk, vendor management, and contracts. Real stories and practical tools from 20 years of building programs where none existed.
+author: Jerry Abrams
+url: "https://jerryabrams.github.io"
+theme: minima
+github_username: jerryabrams
+linkedin_username: jerry-abrams
+header_pages:
+  - about.md
+  - portfolio.md
