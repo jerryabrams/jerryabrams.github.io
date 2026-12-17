@@ -14,5 +14,6 @@ Free templates I have published. All sample data is fictional.
 - **[IT Vendor Due Diligence Checklist](https://github.com/jerryabrams/it-vendor-due-diligence-checklist):** Excel checklist with risk tiers, required documents by tier, vendor staff screening, expiration tracking, and a ready to onboard dashboard.
 - **[Breach Notification Tracker](https://github.com/jerryabrams/breach-notification-tracker):** Excel tracker for data breach response with state, client, and member notices, a 24 step playbook checklist, tasks and owners, remediation, and a dashboard.
 - **[Risk Quantification Workbook](https://github.com/jerryabrams/risk-quantification-workbook):** a practice workbook that puts a dollar range on a risk using frequency and cost estimates, compares response options against a risk appetite, and drafts a leadership summary. A learning tool with a fictional scenario.
+- **[Implementation Planner](https://github.com/jerryabrams/implementation-planner):** 13 tab Excel workbook for rolling out a new process or application, with stakeholders, RACI, risk of standing still, phased team rollout, go live readiness, rollback and hypercare, and adoption measures.
 
 These are business templates, not legal or compliance advice. Have your Legal and Information Security teams review them before use.
